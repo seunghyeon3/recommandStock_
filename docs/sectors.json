@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026년 12월 01일 19:04 (KST)",
-  "generated_at_iso": "2026-12-01T19:04:16.305520+09:00",
+  "generated_at": "2026년 12월 03일 01:55 (KST)",
+  "generated_at_iso": "2026-12-03T01:55:32.246020+09:00",
   "total_sectors": 10,
-  "top_sector": "통신·미디어",
-  "market_date": "2026-12-01",
+  "top_sector": "헬스케어·바이오",
+  "market_date": "2026-12-02",
   "macro_raw": {
     "sox": {
       "ticker": "^SOX",
-      "day_chg": 2.743,
-      "month_chg": -8.613,
-      "signal": -1.2125
+      "day_chg": -2.436,
+      "month_chg": -6.641,
+      "signal": -3.2107
     },
     "dxy": {
       "ticker": "DX-Y.NYB",
-      "day_chg": -0.191,
-      "month_chg": 2.4,
-      "signal": 0.6247
+      "day_chg": 0.112,
+      "month_chg": 3.034,
+      "signal": 0.966
     },
     "rate": {
       "ticker": "^TNX",
-      "day_chg": -0.263,
-      "month_chg": -0.122,
-      "signal": -0.1682
+      "day_chg": 0.356,
+      "month_chg": 3.637,
+      "signal": 1.2692
     },
     "china": {
       "ticker": "000300.SS",
@@ -31,142 +31,29 @@
     },
     "vix": {
       "ticker": "^VIX",
-      "day_chg": -3.097,
-      "month_chg": 0.615,
-      "signal": -1.1157
+      "day_chg": -2.181,
+      "month_chg": -10.922,
+      "signal": -3.0567
     }
   },
   "macro": {
-    "sox": -1.2125,
-    "dxy": 0.6247,
-    "rate": -0.1682,
+    "sox": -3.2107,
+    "dxy": 0.966,
+    "rate": 1.2692,
     "china": 0.0,
-    "vix": -1.1157
+    "vix": -3.0567
   },
   "sectors": [
-    {
-      "id": "communication",
-      "name": "통신·미디어",
-      "name_en": "Communication & Media",
-      "icon": "📡",
-      "description": "5G·콘텐츠·플랫폼 미디어 섹터",
-      "score": 1.055,
-      "etf_score": 2.791,
-      "grade": "📈 매수",
-      "grade_color": "buy",
-      "news": "K팝·K드라마 글로벌 스트리밍 성장. 5G 킬러콘텐츠 수익화 본격화.",
-      "etfs": [
-        "XLC",
-        "IYZ",
-        "FCOM"
-      ],
-      "etf_details": [
-        {
-          "ticker": "XLC",
-          "price": 109.26,
-          "change_pct": 1.66,
-          "month_change": 8.98,
-          "vol_ratio": 0.83,
-          "score": 3.566
-        },
-        {
-          "ticker": "IYZ",
-          "price": 38.81,
-          "change_pct": 1.54,
-          "month_change": 3.36,
-          "vol_ratio": 1.13,
-          "score": 2.473
-        },
-        {
-          "ticker": "FCOM",
-          "price": 69.59,
-          "change_pct": 1.84,
-          "month_change": 7.52,
-          "vol_ratio": 0.65,
-          "score": 2.333
-        }
-      ],
-      "breakdown": {
-        "etf": 0.977,
-        "sox": -0.061,
-        "dxy": -0.062,
-        "rate": 0.034,
-        "china": 0.0,
-        "vix": 0.167
-      },
-      "sensitivity": {
-        "etf": 0.35,
-        "sox": 0.05,
-        "dxy": -0.1,
-        "rate": -0.2,
-        "china": 0.15,
-        "vix": -0.15
-      },
-      "korean_stocks": [
-        {
-          "ticker": "017670",
-          "name": "SK텔레콤",
-          "reason": "5G·AI 통신 선도"
-        },
-        {
-          "ticker": "030200",
-          "name": "KT",
-          "reason": "B2B AI·클라우드"
-        },
-        {
-          "ticker": "032640",
-          "name": "LG유플러스",
-          "reason": "B2C 5G 서비스"
-        },
-        {
-          "ticker": "035420",
-          "name": "NAVER",
-          "reason": "콘텐츠 플랫폼 1위"
-        },
-        {
-          "ticker": "035720",
-          "name": "카카오",
-          "reason": "메신저·콘텐츠 생태계"
-        },
-        {
-          "ticker": "041510",
-          "name": "에스엠",
-          "reason": "K팝 콘텐츠 글로벌"
-        },
-        {
-          "ticker": "352820",
-          "name": "하이브",
-          "reason": "K팝 IP 플랫폼"
-        },
-        {
-          "ticker": "035900",
-          "name": "JYP Ent.",
-          "reason": "스트리밍 음원 수혜"
-        },
-        {
-          "ticker": "122870",
-          "name": "와이지엔터테인먼트",
-          "reason": "K팝 IP 확장"
-        },
-        {
-          "ticker": "259960",
-          "name": "크래프톤",
-          "reason": "게임·미디어 융합"
-        }
-      ],
-      "updated_at": "2026-12-01 19:04",
-      "rank": 1
-    },
     {
       "id": "health",
       "name": "헬스케어·바이오",
       "name_en": "Healthcare & Biotech",
       "icon": "🧬",
       "description": "신약·의료기기·바이오시밀러 성장 섹터",
-      "score": 0.884,
-      "etf_score": 1.834,
-      "grade": "📈 매수",
-      "grade_color": "buy",
+      "score": 0.29,
+      "etf_score": 0.308,
+      "grade": "➡️ 중립",
+      "grade_color": "neut",
       "news": "비만치료제·GLP-1 성장 지속. 바이오시밀러 유럽·미국 시장 확대.",
       "etfs": [
         "XLV",
@@ -176,36 +63,36 @@
       "etf_details": [
         {
           "ticker": "XLV",
-          "price": 183.3,
-          "change_pct": -0.49,
-          "month_change": -0.7,
-          "vol_ratio": 0.92,
-          "score": -0.813
+          "price": 184.24,
+          "change_pct": 1.91,
+          "month_change": -0.2,
+          "vol_ratio": 0.38,
+          "score": -1.813
         },
         {
           "ticker": "IBB",
-          "price": 220.49,
-          "change_pct": 0.41,
-          "month_change": 3.13,
-          "vol_ratio": 1.82,
-          "score": 4.687
+          "price": 226.04,
+          "change_pct": 2.97,
+          "month_change": 5.73,
+          "vol_ratio": 0.49,
+          "score": 1.426
         },
         {
           "ticker": "XBI",
-          "price": 160.26,
-          "change_pct": 1.11,
-          "month_change": 5.4,
-          "vol_ratio": 0.76,
-          "score": 1.629
+          "price": 163.3,
+          "change_pct": 1.83,
+          "month_change": 7.4,
+          "vol_ratio": 0.4,
+          "score": 1.31
         }
       ],
       "breakdown": {
-        "etf": 0.642,
+        "etf": 0.108,
         "sox": -0.0,
-        "dxy": -0.031,
-        "rate": 0.05,
+        "dxy": -0.048,
+        "rate": -0.381,
         "china": 0.0,
-        "vix": 0.223
+        "vix": 0.611
       },
       "sensitivity": {
         "etf": 0.35,
@@ -267,460 +154,121 @@
           "reason": "신약 라이선스아웃"
         }
       ],
-      "updated_at": "2026-12-01 19:04",
-      "rank": 2
+      "updated_at": "2026-12-03 01:55",
+      "rank": 1
     },
     {
-      "id": "realestate",
-      "name": "부동산·인프라",
-      "name_en": "Real Estate & Infrastructure",
-      "icon": "🏗️",
-      "description": "리츠·데이터센터·물류인프라 섹터",
-      "score": 0.373,
-      "etf_score": 0.426,
+      "id": "communication",
+      "name": "통신·미디어",
+      "name_en": "Communication & Media",
+      "icon": "📡",
+      "description": "5G·콘텐츠·플랫폼 미디어 섹터",
+      "score": 0.035,
+      "etf_score": 0.25,
       "grade": "➡️ 중립",
       "grade_color": "neut",
-      "news": "데이터센터 리츠 급성장. AI 인프라 투자로 산업용 부동산 수요 폭발.",
+      "news": "K팝·K드라마 글로벌 스트리밍 성장. 5G 킬러콘텐츠 수익화 본격화.",
       "etfs": [
-        "XLRE",
-        "VNQ",
-        "IYR"
+        "XLC",
+        "IYZ",
+        "FCOM"
       ],
       "etf_details": [
         {
-          "ticker": "XLRE",
-          "price": 43.69,
-          "change_pct": -1.02,
-          "month_change": 0.11,
-          "vol_ratio": 1.19,
-          "score": 0.398
+          "ticker": "XLC",
+          "price": 110.57,
+          "change_pct": -0.29,
+          "month_change": 10.28,
+          "vol_ratio": 0.31,
+          "score": 1.217
         },
         {
-          "ticker": "VNQ",
-          "price": 95.15,
-          "change_pct": -1.13,
-          "month_change": 0.09,
-          "vol_ratio": 1.04,
-          "score": -0.242
+          "ticker": "IYZ",
+          "price": 39.9,
+          "change_pct": 0.23,
+          "month_change": 6.26,
+          "vol_ratio": 0.16,
+          "score": -0.772
         },
         {
-          "ticker": "IYR",
-          "price": 100.93,
-          "change_pct": -1.1,
-          "month_change": 0.03,
-          "vol_ratio": 1.39,
-          "score": 1.122
+          "ticker": "FCOM",
+          "price": 70.32,
+          "change_pct": -0.3,
+          "month_change": 8.65,
+          "vol_ratio": 0.24,
+          "score": 0.306
         }
       ],
       "breakdown": {
-        "etf": 0.149,
-        "sox": 0.061,
-        "dxy": -0.062,
-        "rate": 0.059,
+        "etf": 0.088,
+        "sox": -0.161,
+        "dxy": -0.097,
+        "rate": -0.254,
         "china": 0.0,
-        "vix": 0.167
+        "vix": 0.459
       },
       "sensitivity": {
         "etf": 0.35,
-        "sox": -0.05,
+        "sox": 0.05,
         "dxy": -0.1,
-        "rate": -0.35,
-        "china": 0.1,
+        "rate": -0.2,
+        "china": 0.15,
         "vix": -0.15
       },
       "korean_stocks": [
         {
-          "ticker": "006360",
-          "name": "GS건설",
-          "reason": "대형 건설 인프라"
-        },
-        {
-          "ticker": "000720",
-          "name": "현대건설",
-          "reason": "해외 플랜트 수주"
-        },
-        {
-          "ticker": "047040",
-          "name": "대우건설",
-          "reason": "주택·인프라 복합"
-        },
-        {
-          "ticker": "011200",
-          "name": "HMM",
-          "reason": "해운 물류 인프라"
-        },
-        {
-          "ticker": "003030",
-          "name": "세아제강",
-          "reason": "건설 철강 소재"
-        },
-        {
-          "ticker": "010780",
-          "name": "아이에스동서",
-          "reason": "환경·인프라 건설"
-        },
-        {
-          "ticker": "028260",
-          "name": "삼성물산",
-          "reason": "건설·유통 복합"
-        },
-        {
-          "ticker": "000210",
-          "name": "대림산업(DL)",
-          "reason": "석유화학·건설"
-        },
-        {
-          "ticker": "096770",
-          "name": "SK이노베이션",
-          "reason": "에너지·인프라"
-        },
-        {
-          "ticker": "001440",
-          "name": "대한해운",
-          "reason": "벌크·탱커 해운"
-        }
-      ],
-      "updated_at": "2026-12-01 19:04",
-      "rank": 3
-    },
-    {
-      "id": "consumer",
-      "name": "소비재·유통",
-      "name_en": "Consumer & Retail",
-      "icon": "🛍️",
-      "description": "경기소비재·필수소비재·리테일 섹터",
-      "score": 0.046,
-      "etf_score": -0.335,
-      "grade": "➡️ 중립",
-      "grade_color": "neut",
-      "news": "미국 소비자 지출 견조. K-브랜드 글로벌 프리미엄화 가속.",
-      "etfs": [
-        "XLY",
-        "XLP",
-        "FDIS"
-      ],
-      "etf_details": [
-        {
-          "ticker": "XLY",
-          "price": 120.29,
-          "change_pct": 0.27,
-          "month_change": 1.8,
-          "vol_ratio": 0.76,
-          "score": -0.132
-        },
-        {
-          "ticker": "XLP",
-          "price": 91.21,
-          "change_pct": -1.59,
-          "month_change": 0.42,
-          "vol_ratio": 0.93,
-          "score": -0.755
-        },
-        {
-          "ticker": "FDIS",
-          "price": 103.95,
-          "change_pct": 0.3,
-          "month_change": 1.43,
-          "vol_ratio": 0.8,
-          "score": -0.118
-        }
-      ],
-      "breakdown": {
-        "etf": -0.1,
-        "sox": -0.0,
-        "dxy": -0.094,
-        "rate": 0.017,
-        "china": 0.0,
-        "vix": 0.223
-      },
-      "sensitivity": {
-        "etf": 0.3,
-        "sox": 0.0,
-        "dxy": -0.15,
-        "rate": -0.1,
-        "china": 0.25,
-        "vix": -0.2
-      },
-      "korean_stocks": [
-        {
-          "ticker": "005380",
-          "name": "현대차",
-          "reason": "글로벌 전기차 확장"
-        },
-        {
-          "ticker": "000270",
-          "name": "기아",
-          "reason": "SUV·전기차 수출"
-        },
-        {
-          "ticker": "004170",
-          "name": "신세계",
-          "reason": "프리미엄 유통 강자"
-        },
-        {
-          "ticker": "069960",
-          "name": "현대백화점",
-          "reason": "고급 소비 리더"
-        },
-        {
-          "ticker": "282330",
-          "name": "BGF리테일",
-          "reason": "편의점 1위 CU"
-        },
-        {
-          "ticker": "139480",
-          "name": "이마트",
-          "reason": "대형마트 1위"
-        },
-        {
-          "ticker": "271560",
-          "name": "오리온",
-          "reason": "중국·동남아 확장"
-        },
-        {
-          "ticker": "097950",
-          "name": "CJ제일제당",
-          "reason": "K-푸드 글로벌화"
-        },
-        {
-          "ticker": "161390",
-          "name": "한국타이어앤테크놀로지",
-          "reason": "전기차 타이어 수혜"
-        },
-        {
-          "ticker": "004990",
-          "name": "롯데지주",
-          "reason": "유통 복합 포트폴리오"
-        }
-      ],
-      "updated_at": "2026-12-01 19:04",
-      "rank": 4
-    },
-    {
-      "id": "ai",
-      "name": "AI·소프트웨어",
-      "name_en": "AI & Software",
-      "icon": "🤖",
-      "description": "생성AI·데이터·플랫폼 고성장 섹터",
-      "score": 0.021,
-      "etf_score": -0.108,
-      "grade": "➡️ 중립",
-      "grade_color": "neut",
-      "news": "생성AI 채택 가속화로 소프트웨어 기업 실적 상향. 클라우드 지출 증가세.",
-      "etfs": [
-        "AIQ",
-        "BOTZ",
-        "ARKK"
-      ],
-      "etf_details": [
-        {
-          "ticker": "AIQ",
-          "price": 56.27,
-          "change_pct": 1.42,
-          "month_change": -4.84,
-          "vol_ratio": 0.64,
-          "score": -2.809
-        },
-        {
-          "ticker": "BOTZ",
-          "price": 31.2,
-          "change_pct": 3.11,
-          "month_change": -3.32,
-          "vol_ratio": 2.72,
-          "score": 6.811
-        },
-        {
-          "ticker": "ARKK",
-          "price": 71.47,
-          "change_pct": 2.83,
-          "month_change": -9.49,
-          "vol_ratio": 0.58,
-          "score": -4.327
-        }
-      ],
-      "breakdown": {
-        "etf": -0.038,
-        "sox": -0.182,
-        "dxy": 0.031,
-        "rate": 0.042,
-        "china": 0.0,
-        "vix": 0.167
-      },
-      "sensitivity": {
-        "etf": 0.35,
-        "sox": 0.15,
-        "dxy": 0.05,
-        "rate": -0.25,
-        "china": 0.05,
-        "vix": -0.15
-      },
-      "korean_stocks": [
-        {
-          "ticker": "035420",
-          "name": "NAVER",
-          "reason": "하이퍼클로바X AI 선도"
-        },
-        {
-          "ticker": "035720",
-          "name": "카카오",
-          "reason": "AI 전환 기대"
-        },
-        {
-          "ticker": "259960",
-          "name": "크래프톤",
-          "reason": "게임 AI 융합"
+          "ticker": "017670",
+          "name": "SK텔레콤",
+          "reason": "5G·AI 통신 선도"
         },
         {
           "ticker": "030200",
           "name": "KT",
-          "reason": "AI 인프라·클라우드"
+          "reason": "B2B AI·클라우드"
         },
         {
-          "ticker": "017670",
-          "name": "SK텔레콤",
-          "reason": "AI 에이전트 사업"
+          "ticker": "032640",
+          "name": "LG유플러스",
+          "reason": "B2C 5G 서비스"
         },
         {
-          "ticker": "053800",
-          "name": "안랩",
-          "reason": "AI 보안 솔루션"
+          "ticker": "035420",
+          "name": "NAVER",
+          "reason": "콘텐츠 플랫폼 1위"
         },
         {
-          "ticker": "047560",
-          "name": "이스트소프트",
-          "reason": "AI 영상 솔루션"
-        },
-        {
-          "ticker": "263750",
-          "name": "펄어비스",
-          "reason": "AI 게임 개발"
+          "ticker": "035720",
+          "name": "카카오",
+          "reason": "메신저·콘텐츠 생태계"
         },
         {
           "ticker": "041510",
           "name": "에스엠",
-          "reason": "AI 엔터 플랫폼"
+          "reason": "K팝 콘텐츠 글로벌"
         },
         {
-          "ticker": "036570",
-          "name": "엔씨소프트",
-          "reason": "AI NPC·메타버스"
+          "ticker": "352820",
+          "name": "하이브",
+          "reason": "K팝 IP 플랫폼"
+        },
+        {
+          "ticker": "035900",
+          "name": "JYP Ent.",
+          "reason": "스트리밍 음원 수혜"
+        },
+        {
+          "ticker": "122870",
+          "name": "와이지엔터테인먼트",
+          "reason": "K팝 IP 확장"
+        },
+        {
+          "ticker": "259960",
+          "name": "크래프톤",
+          "reason": "게임·미디어 융합"
         }
       ],
-      "updated_at": "2026-12-01 19:04",
-      "rank": 5
-    },
-    {
-      "id": "cleanenergy",
-      "name": "클린에너지·배터리",
-      "name_en": "Clean Energy & Batteries",
-      "icon": "🔋",
-      "description": "태양광·풍력·전기차 배터리 섹터",
-      "score": -0.016,
-      "etf_score": 0.081,
-      "grade": "➡️ 중립",
-      "grade_color": "neut",
-      "news": "IRA 보조금 효과 지속. 전고체 배터리 상용화 타임라인 가시화.",
-      "etfs": [
-        "ICLN",
-        "QCLN",
-        "LIT"
-      ],
-      "etf_details": [
-        {
-          "ticker": "ICLN",
-          "price": 14.89,
-          "change_pct": 0.95,
-          "month_change": -5.34,
-          "vol_ratio": 1.23,
-          "score": -0.848
-        },
-        {
-          "ticker": "QCLN",
-          "price": 41.74,
-          "change_pct": 2.93,
-          "month_change": -5.22,
-          "vol_ratio": 0.34,
-          "score": -3.557
-        },
-        {
-          "ticker": "LIT",
-          "price": 56.16,
-          "change_pct": 1.61,
-          "month_change": -6.48,
-          "vol_ratio": 2.65,
-          "score": 4.648
-        }
-      ],
-      "breakdown": {
-        "etf": 0.024,
-        "sox": -0.061,
-        "dxy": -0.125,
-        "rate": 0.034,
-        "china": 0.0,
-        "vix": 0.112
-      },
-      "sensitivity": {
-        "etf": 0.3,
-        "sox": 0.05,
-        "dxy": -0.2,
-        "rate": -0.2,
-        "china": 0.25,
-        "vix": -0.1
-      },
-      "korean_stocks": [
-        {
-          "ticker": "373220",
-          "name": "LG에너지솔루션",
-          "reason": "배터리 글로벌 2위"
-        },
-        {
-          "ticker": "006400",
-          "name": "삼성SDI",
-          "reason": "전고체 배터리 선도"
-        },
-        {
-          "ticker": "051910",
-          "name": "LG화학",
-          "reason": "배터리 소재 수직계열"
-        },
-        {
-          "ticker": "086520",
-          "name": "에코프로",
-          "reason": "양극재 국내 1위"
-        },
-        {
-          "ticker": "247540",
-          "name": "에코프로비엠",
-          "reason": "고성능 양극재"
-        },
-        {
-          "ticker": "009830",
-          "name": "한화솔루션",
-          "reason": "태양광 모듈 수출"
-        },
-        {
-          "ticker": "011790",
-          "name": "SKC",
-          "reason": "동박·배터리 소재"
-        },
-        {
-          "ticker": "003670",
-          "name": "포스코퓨처엠",
-          "reason": "음극재·양극재 종합"
-        },
-        {
-          "ticker": "278280",
-          "name": "천보",
-          "reason": "전해질 리튬염 독점"
-        },
-        {
-          "ticker": "402340",
-          "name": "SK스퀘어",
-          "reason": "배터리 투자 지주"
-        }
-      ],
-      "updated_at": "2026-12-01 19:04",
-      "rank": 6
+      "updated_at": "2026-12-03 01:55",
+      "rank": 2
     },
     {
       "id": "finance",
@@ -728,8 +276,8 @@
       "name_en": "Financials & Banking",
       "icon": "🏦",
       "description": "금리·신용·자산관리 핵심 섹터",
-      "score": -0.356,
-      "etf_score": -2.171,
+      "score": -0.03,
+      "etf_score": -4.263,
       "grade": "➡️ 중립",
       "grade_color": "neut",
       "news": "금리 고점 확인 후 은행주 밸류에이션 재평가. 대출 성장 회복 기대.",
@@ -741,36 +289,36 @@
       "etf_details": [
         {
           "ticker": "XLF",
-          "price": 56.87,
-          "change_pct": -0.51,
-          "month_change": -1.2,
-          "vol_ratio": 0.97,
-          "score": -0.788
+          "price": 57.34,
+          "change_pct": 0.88,
+          "month_change": -0.38,
+          "vol_ratio": 0.31,
+          "score": -2.579
         },
         {
           "ticker": "KRE",
-          "price": 69.42,
-          "change_pct": -1.32,
-          "month_change": -5.85,
-          "vol_ratio": 1.06,
-          "score": -2.612
+          "price": 68.89,
+          "change_pct": 0.01,
+          "month_change": -6.56,
+          "vol_ratio": 0.3,
+          "score": -5.433
         },
         {
           "ticker": "KBE",
-          "price": 63.74,
-          "change_pct": -1.29,
-          "month_change": -5.19,
-          "vol_ratio": 0.87,
-          "score": -3.112
+          "price": 63.53,
+          "change_pct": 0.24,
+          "month_change": -5.5,
+          "vol_ratio": 0.33,
+          "score": -4.776
         }
       ],
       "breakdown": {
-        "etf": -0.651,
-        "sox": 0.061,
-        "dxy": 0.062,
-        "rate": -0.05,
+        "etf": -1.279,
+        "sox": 0.161,
+        "dxy": 0.097,
+        "rate": 0.381,
         "china": 0.0,
-        "vix": 0.223
+        "vix": 0.611
       },
       "sensitivity": {
         "etf": 0.3,
@@ -832,8 +380,121 @@
           "reason": "소형 고배당 증권"
         }
       ],
-      "updated_at": "2026-12-01 19:04",
-      "rank": 7
+      "updated_at": "2026-12-03 01:55",
+      "rank": 3
+    },
+    {
+      "id": "consumer",
+      "name": "소비재·유통",
+      "name_en": "Consumer & Retail",
+      "icon": "🛍️",
+      "description": "경기소비재·필수소비재·리테일 섹터",
+      "score": -0.216,
+      "etf_score": -1.852,
+      "grade": "➡️ 중립",
+      "grade_color": "neut",
+      "news": "미국 소비자 지출 견조. K-브랜드 글로벌 프리미엄화 가속.",
+      "etfs": [
+        "XLY",
+        "XLP",
+        "FDIS"
+      ],
+      "etf_details": [
+        {
+          "ticker": "XLY",
+          "price": 121.5,
+          "change_pct": 0.08,
+          "month_change": 2.83,
+          "vol_ratio": 0.23,
+          "score": -1.897
+        },
+        {
+          "ticker": "XLP",
+          "price": 91.62,
+          "change_pct": 1.22,
+          "month_change": 0.88,
+          "vol_ratio": 0.38,
+          "score": -1.644
+        },
+        {
+          "ticker": "FDIS",
+          "price": 104.74,
+          "change_pct": -0.04,
+          "month_change": 2.2,
+          "vol_ratio": 0.28,
+          "score": -2.014
+        }
+      ],
+      "breakdown": {
+        "etf": -0.556,
+        "sox": -0.0,
+        "dxy": -0.145,
+        "rate": -0.127,
+        "china": 0.0,
+        "vix": 0.611
+      },
+      "sensitivity": {
+        "etf": 0.3,
+        "sox": 0.0,
+        "dxy": -0.15,
+        "rate": -0.1,
+        "china": 0.25,
+        "vix": -0.2
+      },
+      "korean_stocks": [
+        {
+          "ticker": "005380",
+          "name": "현대차",
+          "reason": "글로벌 전기차 확장"
+        },
+        {
+          "ticker": "000270",
+          "name": "기아",
+          "reason": "SUV·전기차 수출"
+        },
+        {
+          "ticker": "004170",
+          "name": "신세계",
+          "reason": "프리미엄 유통 강자"
+        },
+        {
+          "ticker": "069960",
+          "name": "현대백화점",
+          "reason": "고급 소비 리더"
+        },
+        {
+          "ticker": "282330",
+          "name": "BGF리테일",
+          "reason": "편의점 1위 CU"
+        },
+        {
+          "ticker": "139480",
+          "name": "이마트",
+          "reason": "대형마트 1위"
+        },
+        {
+          "ticker": "271560",
+          "name": "오리온",
+          "reason": "중국·동남아 확장"
+        },
+        {
+          "ticker": "097950",
+          "name": "CJ제일제당",
+          "reason": "K-푸드 글로벌화"
+        },
+        {
+          "ticker": "161390",
+          "name": "한국타이어앤테크놀로지",
+          "reason": "전기차 타이어 수혜"
+        },
+        {
+          "ticker": "004990",
+          "name": "롯데지주",
+          "reason": "유통 복합 포트폴리오"
+        }
+      ],
+      "updated_at": "2026-12-03 01:55",
+      "rank": 4
     },
     {
       "id": "energy",
@@ -841,8 +502,8 @@
       "name_en": "Energy & Materials",
       "icon": "⚡",
       "description": "원유·원자력·희토류 자원 섹터",
-      "score": -0.545,
-      "etf_score": -2.56,
+      "score": -0.573,
+      "etf_score": -4.251,
       "grade": "📉 관망",
       "grade_color": "watch",
       "news": "원유 공급 불안과 원전 르네상스로 에너지 섹터 주목. LNG 수요 증가 지속.",
@@ -854,36 +515,36 @@
       "etf_details": [
         {
           "ticker": "XLE",
-          "price": 62.22,
-          "change_pct": 0.89,
-          "month_change": -7.48,
-          "vol_ratio": 0.92,
-          "score": -2.942
+          "price": 63.94,
+          "change_pct": 1.36,
+          "month_change": -4.91,
+          "vol_ratio": 0.46,
+          "score": -3.587
         },
         {
           "ticker": "XLB",
-          "price": 51.84,
-          "change_pct": -0.59,
-          "month_change": -3.41,
-          "vol_ratio": 0.82,
-          "score": -2.338
+          "price": 51.58,
+          "change_pct": -0.23,
+          "month_change": -3.89,
+          "vol_ratio": 0.35,
+          "score": -4.232
         },
         {
           "ticker": "URA",
-          "price": 29.84,
-          "change_pct": 2.3,
-          "month_change": -9.38,
-          "vol_ratio": 1.11,
-          "score": -2.401
+          "price": 30.61,
+          "change_pct": 0.41,
+          "month_change": -7.03,
+          "vol_ratio": 0.43,
+          "score": -4.934
         }
       ],
       "breakdown": {
-        "etf": -0.64,
-        "sox": 0.061,
-        "dxy": -0.125,
-        "rate": -0.008,
+        "etf": -1.063,
+        "sox": 0.161,
+        "dxy": -0.193,
+        "rate": 0.063,
         "china": 0.0,
-        "vix": 0.167
+        "vix": 0.459
       },
       "sensitivity": {
         "etf": 0.25,
@@ -945,8 +606,121 @@
           "reason": "동박·에너지 소재"
         }
       ],
-      "updated_at": "2026-12-01 19:04",
-      "rank": 8
+      "updated_at": "2026-12-03 01:55",
+      "rank": 5
+    },
+    {
+      "id": "realestate",
+      "name": "부동산·인프라",
+      "name_en": "Real Estate & Infrastructure",
+      "icon": "🏗️",
+      "description": "리츠·데이터센터·물류인프라 섹터",
+      "score": -0.74,
+      "etf_score": -2.339,
+      "grade": "📉 관망",
+      "grade_color": "watch",
+      "news": "데이터센터 리츠 급성장. AI 인프라 투자로 산업용 부동산 수요 폭발.",
+      "etfs": [
+        "XLRE",
+        "VNQ",
+        "IYR"
+      ],
+      "etf_details": [
+        {
+          "ticker": "XLRE",
+          "price": 43.81,
+          "change_pct": 0.59,
+          "month_change": 0.4,
+          "vol_ratio": 0.34,
+          "score": -2.233
+        },
+        {
+          "ticker": "VNQ",
+          "price": 95.44,
+          "change_pct": 0.48,
+          "month_change": 0.4,
+          "vol_ratio": 0.3,
+          "score": -2.431
+        },
+        {
+          "ticker": "IYR",
+          "price": 101.15,
+          "change_pct": 0.5,
+          "month_change": 0.25,
+          "vol_ratio": 0.34,
+          "score": -2.355
+        }
+      ],
+      "breakdown": {
+        "etf": -0.819,
+        "sox": 0.161,
+        "dxy": -0.097,
+        "rate": -0.444,
+        "china": 0.0,
+        "vix": 0.459
+      },
+      "sensitivity": {
+        "etf": 0.35,
+        "sox": -0.05,
+        "dxy": -0.1,
+        "rate": -0.35,
+        "china": 0.1,
+        "vix": -0.15
+      },
+      "korean_stocks": [
+        {
+          "ticker": "006360",
+          "name": "GS건설",
+          "reason": "대형 건설 인프라"
+        },
+        {
+          "ticker": "000720",
+          "name": "현대건설",
+          "reason": "해외 플랜트 수주"
+        },
+        {
+          "ticker": "047040",
+          "name": "대우건설",
+          "reason": "주택·인프라 복합"
+        },
+        {
+          "ticker": "011200",
+          "name": "HMM",
+          "reason": "해운 물류 인프라"
+        },
+        {
+          "ticker": "003030",
+          "name": "세아제강",
+          "reason": "건설 철강 소재"
+        },
+        {
+          "ticker": "010780",
+          "name": "아이에스동서",
+          "reason": "환경·인프라 건설"
+        },
+        {
+          "ticker": "028260",
+          "name": "삼성물산",
+          "reason": "건설·유통 복합"
+        },
+        {
+          "ticker": "000210",
+          "name": "대림산업(DL)",
+          "reason": "석유화학·건설"
+        },
+        {
+          "ticker": "096770",
+          "name": "SK이노베이션",
+          "reason": "에너지·인프라"
+        },
+        {
+          "ticker": "001440",
+          "name": "대한해운",
+          "reason": "벌크·탱커 해운"
+        }
+      ],
+      "updated_at": "2026-12-03 01:55",
+      "rank": 6
     },
     {
       "id": "industrial",
@@ -954,8 +728,8 @@
       "name_en": "Industrials & Defense",
       "icon": "🏭",
       "description": "제조·방위산업·인프라 핵심 섹터",
-      "score": -0.624,
-      "etf_score": -1.047,
+      "score": -1.496,
+      "etf_score": -2.089,
       "grade": "📉 관망",
       "grade_color": "watch",
       "news": "K방산 수출 사상 최대. NATO 국방비 증액에 한국 방산주 수혜.",
@@ -967,36 +741,36 @@
       "etf_details": [
         {
           "ticker": "XLI",
-          "price": 166.95,
-          "change_pct": 0.84,
-          "month_change": -1.63,
-          "vol_ratio": 0.89,
-          "score": -0.756
+          "price": 170.91,
+          "change_pct": 0.52,
+          "month_change": 0.71,
+          "vol_ratio": 0.28,
+          "score": -2.386
         },
         {
           "ticker": "ITA",
-          "price": 71.19,
-          "change_pct": 1.18,
-          "month_change": -0.52,
-          "vol_ratio": 0.69,
-          "score": -0.992
+          "price": 72.64,
+          "change_pct": 0.7,
+          "month_change": 1.5,
+          "vol_ratio": 0.42,
+          "score": -1.455
         },
         {
           "ticker": "PPA",
-          "price": 158.15,
-          "change_pct": 1.13,
-          "month_change": -1.73,
-          "vol_ratio": 0.71,
-          "score": -1.393
+          "price": 161.57,
+          "change_pct": 0.73,
+          "month_change": 0.4,
+          "vol_ratio": 0.28,
+          "score": -2.425
         }
       ],
       "breakdown": {
-        "etf": -0.314,
-        "sox": -0.061,
-        "dxy": 0.094,
-        "rate": -0.008,
+        "etf": -0.627,
+        "sox": -0.161,
+        "dxy": 0.145,
+        "rate": 0.063,
         "china": 0.0,
-        "vix": -0.335
+        "vix": -0.917
       },
       "sensitivity": {
         "etf": 0.3,
@@ -1058,7 +832,233 @@
           "reason": "방산 소재 조달"
         }
       ],
-      "updated_at": "2026-12-01 19:04",
+      "updated_at": "2026-12-03 01:55",
+      "rank": 7
+    },
+    {
+      "id": "cleanenergy",
+      "name": "클린에너지·배터리",
+      "name_en": "Clean Energy & Batteries",
+      "icon": "🔋",
+      "description": "태양광·풍력·전기차 배터리 섹터",
+      "score": -1.532,
+      "etf_score": -4.1,
+      "grade": "📉 관망",
+      "grade_color": "watch",
+      "news": "IRA 보조금 효과 지속. 전고체 배터리 상용화 타임라인 가시화.",
+      "etfs": [
+        "ICLN",
+        "QCLN",
+        "LIT"
+      ],
+      "etf_details": [
+        {
+          "ticker": "ICLN",
+          "price": 15.33,
+          "change_pct": -0.39,
+          "month_change": -2.54,
+          "vol_ratio": 0.43,
+          "score": -3.467
+        },
+        {
+          "ticker": "QCLN",
+          "price": 43.91,
+          "change_pct": -0.68,
+          "month_change": -0.29,
+          "vol_ratio": 0.22,
+          "score": -3.497
+        },
+        {
+          "ticker": "LIT",
+          "price": 56.5,
+          "change_pct": -0.55,
+          "month_change": -5.91,
+          "vol_ratio": 0.31,
+          "score": -5.336
+        }
+      ],
+      "breakdown": {
+        "etf": -1.23,
+        "sox": -0.161,
+        "dxy": -0.193,
+        "rate": -0.254,
+        "china": 0.0,
+        "vix": 0.306
+      },
+      "sensitivity": {
+        "etf": 0.3,
+        "sox": 0.05,
+        "dxy": -0.2,
+        "rate": -0.2,
+        "china": 0.25,
+        "vix": -0.1
+      },
+      "korean_stocks": [
+        {
+          "ticker": "373220",
+          "name": "LG에너지솔루션",
+          "reason": "배터리 글로벌 2위"
+        },
+        {
+          "ticker": "006400",
+          "name": "삼성SDI",
+          "reason": "전고체 배터리 선도"
+        },
+        {
+          "ticker": "051910",
+          "name": "LG화학",
+          "reason": "배터리 소재 수직계열"
+        },
+        {
+          "ticker": "086520",
+          "name": "에코프로",
+          "reason": "양극재 국내 1위"
+        },
+        {
+          "ticker": "247540",
+          "name": "에코프로비엠",
+          "reason": "고성능 양극재"
+        },
+        {
+          "ticker": "009830",
+          "name": "한화솔루션",
+          "reason": "태양광 모듈 수출"
+        },
+        {
+          "ticker": "011790",
+          "name": "SKC",
+          "reason": "동박·배터리 소재"
+        },
+        {
+          "ticker": "003670",
+          "name": "포스코퓨처엠",
+          "reason": "음극재·양극재 종합"
+        },
+        {
+          "ticker": "278280",
+          "name": "천보",
+          "reason": "전해질 리튬염 독점"
+        },
+        {
+          "ticker": "402340",
+          "name": "SK스퀘어",
+          "reason": "배터리 투자 지주"
+        }
+      ],
+      "updated_at": "2026-12-03 01:55",
+      "rank": 8
+    },
+    {
+      "id": "ai",
+      "name": "AI·소프트웨어",
+      "name_en": "AI & Software",
+      "icon": "🤖",
+      "description": "생성AI·데이터·플랫폼 고성장 섹터",
+      "score": -1.73,
+      "etf_score": -4.108,
+      "grade": "📉 관망",
+      "grade_color": "watch",
+      "news": "생성AI 채택 가속화로 소프트웨어 기업 실적 상향. 클라우드 지출 증가세.",
+      "etfs": [
+        "AIQ",
+        "BOTZ",
+        "ARKK"
+      ],
+      "etf_details": [
+        {
+          "ticker": "AIQ",
+          "price": 57.08,
+          "change_pct": -0.66,
+          "month_change": -3.48,
+          "vol_ratio": 0.5,
+          "score": -3.661
+        },
+        {
+          "ticker": "BOTZ",
+          "price": 31.09,
+          "change_pct": -0.54,
+          "month_change": -3.66,
+          "vol_ratio": 0.38,
+          "score": -4.147
+        },
+        {
+          "ticker": "ARKK",
+          "price": 74.32,
+          "change_pct": 0.69,
+          "month_change": -5.87,
+          "vol_ratio": 0.39,
+          "score": -4.516
+        }
+      ],
+      "breakdown": {
+        "etf": -1.438,
+        "sox": -0.482,
+        "dxy": 0.048,
+        "rate": -0.317,
+        "china": 0.0,
+        "vix": 0.459
+      },
+      "sensitivity": {
+        "etf": 0.35,
+        "sox": 0.15,
+        "dxy": 0.05,
+        "rate": -0.25,
+        "china": 0.05,
+        "vix": -0.15
+      },
+      "korean_stocks": [
+        {
+          "ticker": "035420",
+          "name": "NAVER",
+          "reason": "하이퍼클로바X AI 선도"
+        },
+        {
+          "ticker": "035720",
+          "name": "카카오",
+          "reason": "AI 전환 기대"
+        },
+        {
+          "ticker": "259960",
+          "name": "크래프톤",
+          "reason": "게임 AI 융합"
+        },
+        {
+          "ticker": "030200",
+          "name": "KT",
+          "reason": "AI 인프라·클라우드"
+        },
+        {
+          "ticker": "017670",
+          "name": "SK텔레콤",
+          "reason": "AI 에이전트 사업"
+        },
+        {
+          "ticker": "053800",
+          "name": "안랩",
+          "reason": "AI 보안 솔루션"
+        },
+        {
+          "ticker": "047560",
+          "name": "이스트소프트",
+          "reason": "AI 영상 솔루션"
+        },
+        {
+          "ticker": "263750",
+          "name": "펄어비스",
+          "reason": "AI 게임 개발"
+        },
+        {
+          "ticker": "041510",
+          "name": "에스엠",
+          "reason": "AI 엔터 플랫폼"
+        },
+        {
+          "ticker": "036570",
+          "name": "엔씨소프트",
+          "reason": "AI NPC·메타버스"
+        }
+      ],
+      "updated_at": "2026-12-03 01:55",
       "rank": 9
     },
     {
@@ -1067,10 +1067,10 @@
       "name_en": "Technology & Semiconductors",
       "icon": "💾",
       "description": "AI·반도체·클라우드 중심 성장 섹터",
-      "score": -1.295,
-      "etf_score": -3.972,
-      "grade": "📉 관망",
-      "grade_color": "watch",
+      "score": -2.424,
+      "etf_score": -6.11,
+      "grade": "❄️ 회피",
+      "grade_color": "cold",
       "news": "반도체 AI 수요 급증으로 빅테크 설비투자 확대 중. HBM 메모리 공급 부족 지속.",
       "etfs": [
         "XLK",
@@ -1080,36 +1080,36 @@
       "etf_details": [
         {
           "ticker": "XLK",
-          "price": 161.85,
-          "change_pct": 1.06,
-          "month_change": -7.1,
-          "vol_ratio": 0.74,
-          "score": -3.466
+          "price": 163.69,
+          "change_pct": -1.12,
+          "month_change": -6.06,
+          "vol_ratio": 0.27,
+          "score": -5.794
         },
         {
           "ticker": "SOXX",
-          "price": 137.91,
-          "change_pct": 2.86,
-          "month_change": -8.8,
-          "vol_ratio": 0.64,
-          "score": -3.815
+          "price": 141.28,
+          "change_pct": -2.47,
+          "month_change": -6.54,
+          "vol_ratio": 0.52,
+          "score": -5.541
         },
         {
           "ticker": "SMH",
-          "price": 449.22,
-          "change_pct": 2.08,
-          "month_change": -11.62,
-          "vol_ratio": 0.8,
-          "score": -4.635
+          "price": 456.16,
+          "change_pct": -2.35,
+          "month_change": -10.26,
+          "vol_ratio": 0.51,
+          "score": -6.995
         }
       ],
       "breakdown": {
-        "etf": -1.192,
-        "sox": -0.303,
-        "dxy": 0.062,
-        "rate": 0.025,
+        "etf": -1.833,
+        "sox": -0.803,
+        "dxy": 0.097,
+        "rate": -0.19,
         "china": 0.0,
-        "vix": 0.112
+        "vix": 0.306
       },
       "sensitivity": {
         "etf": 0.3,
@@ -1171,7 +1171,7 @@
           "reason": "동박·반도체 소재"
         }
       ],
-      "updated_at": "2026-12-01 19:04",
+      "updated_at": "2026-12-03 01:55",
       "rank": 10
     }
   ]
